@@ -12,14 +12,14 @@ import {
     onAuthStateChanged
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 
-// 👇 এখানে আপনার Firebase কনসোল থেকে পাওয়া config বসান
+// Firebase config
 const firebaseConfig = {
-    apiKey: "YOUR_API_KEY",
-    authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-    projectId: "YOUR_PROJECT_ID",
-    storageBucket: "YOUR_PROJECT_ID.appspot.com",
-    messagingSenderId: "YOUR_SENDER_ID",
-    appId: "YOUR_APP_ID"
+    apiKey: "AIzaSyClKCk_oy7Xdh22SUD0HaGl6eC1l8xV5x4",
+    authDomain: "bangali-tech.firebaseapp.com",
+    projectId: "bangali-tech",
+    storageBucket: "bangali-tech.firebasestorage.app",
+    messagingSenderId: "517817211225",
+    appId: "1:517817211225:web:8511bb68f3ba5fec0d9448"
 };
 
 const app = initializeApp(firebaseConfig);
