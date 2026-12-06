@@ -87,6 +87,73 @@ nav ul li a:hover {
 
 
 /* =================================
+   AUTH (Google Login)
+   ================================= */
+
+#auth-area {
+    flex-shrink: 0;
+}
+
+.auth-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffffff;
+    color: #17243b;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 7px;
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-btn:hover {
+    background: #28a9ff;
+    color: #ffffff;
+}
+
+.auth-btn .g-icon {
+    font-weight: 700;
+    color: #ea4335;
+}
+
+.user-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-photo {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #28a9ff;
+}
+
+.user-name {
+    color: #e5edfa;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.auth-btn.logout {
+    background: transparent;
+    color: #e5edfa;
+    border: 1px solid #34445f;
+    padding: 6px 12px;
+}
+
+.auth-btn.logout:hover {
+    background: #d63a3a;
+    border-color: #d63a3a;
+}
+
+
+/* =================================
    HERO SECTION
    ================================= */
 
@@ -380,6 +447,7 @@ nav ul li a:hover {
 
     header {
         padding: 15px 4%;
+        flex-wrap: wrap;
     }
 
     .brand img {
@@ -453,6 +521,11 @@ nav ul li a:hover {
 
     nav ul li a {
         font-size: 14px;
+    }
+
+    #auth-area {
+        display: flex;
+        justify-content: center;
     }
 
     .hero {
