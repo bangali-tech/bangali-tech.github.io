@@ -7,6 +7,7 @@
 const BANNERS = [
     { image: "https://bangali-tech.github.io/pictures/banner1.jpg", link: "https://bangali-tech.github.io/hot-deals/", alt: "" },
     { image: "https://bangali-tech.github.io/pictures/banner2.jpg", link: "https://bangali-tech.github.io/hot-deals/", alt: "" },
+    { image: "https://bangali-tech.github.io/pictures/banner3.jpg", link: "https://bangali-tech.github.io/desktop-pc/", alt: "" },
     // নতুন ব্যানার যোগ করতে এই লাইনটা কপি করে নিচে বসান আর নাম/লিংক বদলান:
     // { image: "https://bangali-tech.github.io/pictures/banner2.jpg", link: "", alt: "অফার ২" },
 ];
