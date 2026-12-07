@@ -11,7 +11,7 @@ const BANNERS = [
 ];
 
 // 👇 কত মিলিসেকেন্ড পর পর ছবি বদলাবে (1000 = ১ সেকেন্ড)
-const INTERVAL = 3000;
+const INTERVAL = 1500;
 
 const SAMPLES = [
     { bg: "linear-gradient(110deg,#09142b,#0d4c8b)", t: "সেরা দামে সেরা ইলেকট্রনিক্স গ্যাজেট", s: "মোবাইল, কম্পিউটার ও আধুনিক সব পণ্যের সমাহার", btn: "প্রোডাক্ট দেখুন", link: "#products", deco: "🛍️" },
