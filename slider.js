@@ -5,8 +5,8 @@
 // 👇 ব্যানারের ছবি এখানে দিন। image এ ছবির লিংক, link এ ক্লিক করলে কোথায় যাবে (না চাইলে "" রাখুন)
 // image ফাঁকা থাকলে নিচের নমুনা ব্যানার দেখাবে।
 const BANNERS = [
-    { image: "https://bangali-tech.github.io/pictures/banner1.jpg", link: "https://bangali-tech.github.io/hot-deals/", alt: "হাই এন্ড ল্যাপটপ হট ডিল" },
-     { image: "https://bangali-tech.github.io/pictures/banner1.jpg", link: "", alt: "হাই এন্ড ল্যাপটপ হট ডিল" },
+    { image: "https://bangali-tech.github.io/pictures/banner1.jpg", link: "https://bangali-tech.github.io/hot-deals/", alt: "" },
+    { image: "https://bangali-tech.github.io/pictures/banner2.jpg", link: "https://bangali-tech.github.io/hot-deals/", alt: "" },
     // নতুন ব্যানার যোগ করতে এই লাইনটা কপি করে নিচে বসান আর নাম/লিংক বদলান:
     // { image: "https://bangali-tech.github.io/pictures/banner2.jpg", link: "", alt: "অফার ২" },
 ];
